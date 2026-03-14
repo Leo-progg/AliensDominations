@@ -15,6 +15,7 @@ while True:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             pygame.quit() #fechar janela
-            quit() #fechar game
+            quit() #fechar game teste
+            
 
 
